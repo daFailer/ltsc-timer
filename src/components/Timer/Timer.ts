@@ -16,7 +16,7 @@ export default {
 
     const timeLeft = computed(() => {
         const endTime = new Date('2024-07-04T18:30:00');
-        const diff = endTime - now.value;
+        const diff = endTime.getTime() - now.value.getTime();
 
         if (diff <= 0) {
             isFinished.value = true;
