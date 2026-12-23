@@ -7,7 +7,7 @@ export default {
   name: 'Confetti',
   setup() {
     const confettiCount = 100;
-    const confetti = ref([]);
+    const confetti = ref<Array<Record<string, never>>>([]);
 
     const getConfettiStyle = () => {
         const colors = ['#FF0A54', '#FF477E', '#FF7096', '#FF85A1', '#FF99AC', '#FFB3C1', '#FFCCD5'];
